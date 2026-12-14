@@ -1,6 +1,6 @@
 cask "nuvirahub" do
-  version "0.99.15"
-  sha256 "3e5197b3558f3c3d317e4a85d54880a5185b1b5bf96d56f087e51f0025c49243"
+  version "0.99.16"
+  sha256 "af9dfaf178f4308fb696956eca33c8a60d5cb5c7a973345c715158b32cf6255e"
 
   url "https://github.com/nuvira-hub/nuvira/releases/download/v#{version}/nuvira-macos.dmg"
   name "NuviraHub"
